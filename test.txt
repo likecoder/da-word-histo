@@ -1,0 +1,7 @@
+Hello, world! This is a test text. It contains several words, some of which are repeated. Hello again! This test is just a simple example to demonstrate the word frequency counter.
+
+Word frequency counters are useful tools for analyzing text data. They can help identify the most common words in a document, which can be useful for various applications such as text mining, sentiment analysis, and information retrieval.
+
+In this example, we will test the word frequency counter with a small text. The counter should be able to clean the words, remove stopwords, count the frequency of each word, and display the results in a histogram.
+
+Let's see how it works! First, the counter reads the text file and splits it into words. Then, it cleans each word by removing punctuation and converting it to lowercase. Next, it filters out stopwords, which are common words that don't carry much meaning. Finally, it counts the frequency of each remaining word and displays the results.
