@@ -1,0 +1,9 @@
+The quick brown fox jumps over the lazy dog. The dog was very lazy and did not move.
+
+In the world of programming, C++ is a powerful language. Many programmers use C++ for high-performance applications.
+
+文本词频统计是一个常见的任务。通过统计词频，我们可以了解文本的主要内容和关键词汇。这个工具可以帮助用户快速分析文本数据，提取有价值的信息。
+
+无论是英文还是中文文本，这个工具都能有效地处理。它会自动清洗文本，去除标点符号，并将所有单词转换为小写形式。同时，它还支持停用词过滤，忽略那些没有实际意义的虚词。
+
+使用哈希表存储词频可以提高统计效率，而排序功能则可以让用户快速找到出现频率最高的词汇。直方图可视化功能可以直观地展示词频分布，让用户更容易理解数据。
