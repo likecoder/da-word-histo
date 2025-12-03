@@ -1,0 +1,9 @@
+The quick brown fox jumped over the lazy dog. The dog slept all day, and the fox hunted for food.
+
+A cat watched from the tree, curious about the fox and the dog. The cat's eyes followed the fox as it ran through the forest.
+
+Programming in C++ is fun and challenging. C++ is a powerful language for developing efficient applications.
+
+Word frequency analysis is an important task in natural language processing. It helps us understand the content of a text by counting how often each word appears.
+
+The quick brown fox jumped over the lazy dog again. This time, the dog woke up and chased the fox!
